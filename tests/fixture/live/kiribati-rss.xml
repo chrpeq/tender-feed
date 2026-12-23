@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:og="http://ogp.me/ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:schema="http://schema.org/" xmlns:sioc="http://rdfs.org/sioc/ns#" xmlns:sioct="http://rdfs.org/sioc/types#" xmlns:skos="http://www.w3.org/2004/02/skos/core#" xmlns:xsd="http://www.w3.org/2001/XMLSchema#" version="2.0" xml:base="https://www.procurement.gov.ki/rss.xml">
+  <channel>
+    <title>Example Central Procurement Unit (synthetic test data)</title>
+    <link>https://www.procurement.gov.ki/rss.xml</link>
+    <description>Synthetic fixture: invented items in the shape of the Kiribati procurement portal's Drupal RSS feed.</description>
+    <language>en</language>
+
+    <item>
+  <title>EX-SS003-26</title>
+  <link>https://www.procurement.gov.ki/-900634</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EX-SS003-26&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="https://www.procurement.gov.ki/user/0" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;example-user&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;Thu, 10/08/2026 - 23:18&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Example Ministry of Education&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class="field field--name-field-oop field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Open Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-10-06T21:00:00Z" class="datetime"&gt;Wed, 10/07/2026 - 09:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-closing-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Closing Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-11-03T05:00:00Z" class="datetime"&gt;Tue, 11/03/2026 - 18:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-description field--type-text-with-summary field--label-above"&gt;
+    &lt;div class="field__label"&gt;Description&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Charter flight for the repatriation of example sponsored students&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-document field--type-file field--label-above"&gt;
+    &lt;div class="field__label"&gt;Download Document for Tender&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;
+&lt;span class="file file--mime-application-zip file--package-x-generic"&gt; &lt;a href="https://www.procurement.gov.ki/sites/default/files/example/Example-Charter.zip" type="application/zip; length=4988354"&gt;Example-Charter.zip&lt;/a&gt;&lt;/span&gt;
+&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Thu, 08 Oct 2026 11:18:26 +0000</pubDate>
+    <dc:creator>example-user</dc:creator>
+    <guid isPermaLink="false">900707 at https://www.procurement.gov.ki</guid>
+    </item>
+    <item>
+  <title>EX-W002-26</title>
+  <link>https://www.procurement.gov.ki/-900633</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EX-W002-26&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="https://www.procurement.gov.ki/user/0" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;example-user&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;Fri, 10/02/2026 - 14:15&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Example Ministry of Works&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class="field field--name-field-oop field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Open Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-10-08T21:00:00Z" class="datetime"&gt;Fri, 10/09/2026 - 09:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-closing-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Closing Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-10-28T05:00:00Z" class="datetime"&gt;Wed, 10/28/2026 - 17:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-description field--type-text-with-summary field--label-above"&gt;
+    &lt;div class="field__label"&gt;Description&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Example assembly building roof guttering renovation &lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-document field--type-file field--label-above"&gt;
+    &lt;div class="field__label"&gt;Download Document for Tender&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;
+&lt;span class="file file--mime-application-zip file--package-x-generic"&gt; &lt;a href="https://www.procurement.gov.ki/sites/default/files/example/Example-Roof-RFP.zip" type="application/zip; length=356605"&gt;Example-Roof-RFP.zip&lt;/a&gt;&lt;/span&gt;
+&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Fri, 02 Oct 2026 02:15:20 +0000</pubDate>
+    <dc:creator>example-user</dc:creator>
+    <guid isPermaLink="false">900706 at https://www.procurement.gov.ki</guid>
+    </item>
+    <item>
+  <title>EX-SS004-26</title>
+  <link>https://www.procurement.gov.ki/-900632</link>
+  <description>&lt;span class="field field--name-title field--type-string field--label-hidden"&gt;EX-SS004-26&lt;/span&gt;
+&lt;span class="field field--name-uid field--type-entity-reference field--label-hidden"&gt;&lt;span lang="" about="https://www.procurement.gov.ki/user/0" typeof="schema:Person" property="schema:name" datatype="" xml:lang=""&gt;example-user&lt;/span&gt;&lt;/span&gt;
+&lt;span class="field field--name-created field--type-created field--label-hidden"&gt;Fri, 09/25/2026 - 14:56&lt;/span&gt;
+
+            &lt;div class="clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item"&gt;&lt;p&gt;Example Ministry of Works&lt;/p&gt;&lt;/div&gt;
+
+  &lt;div class="field field--name-field-oop field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Open Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-09-24T21:00:00Z" class="datetime"&gt;Fri, 09/25/2026 - 09:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-closing-date field--type-datetime field--label-above"&gt;
+    &lt;div class="field__label"&gt;Closing Date&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;time datetime="2026-10-05T05:00:00Z" class="datetime"&gt;Mon, 10/05/2026 - 17:00&lt;/time&gt;
+&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="clearfix text-formatted field field--name-field-description field--type-text-with-summary field--label-above"&gt;
+    &lt;div class="field__label"&gt;Description&lt;/div&gt;
+              &lt;div class="field__item"&gt;&lt;p&gt;Charter to Example Island (Re-Open)&lt;/p&gt;&lt;/div&gt;
+          &lt;/div&gt;
+
+  &lt;div class="field field--name-field-document field--type-file field--label-above"&gt;
+    &lt;div class="field__label"&gt;Download Document for Tender&lt;/div&gt;
+          &lt;div class="field__items"&gt;
+              &lt;div class="field__item"&gt;
+&lt;span class="file file--mime-application-zip file--package-x-generic"&gt; &lt;a href="https://www.procurement.gov.ki/sites/default/files/example/Example-Charter-RFQ.zip" type="application/zip; length=1077294"&gt;Example-Charter-RFQ.zip&lt;/a&gt;&lt;/span&gt;
+&lt;/div&gt;
+              &lt;/div&gt;
+      &lt;/div&gt;
+</description>
+  <pubDate>Fri, 25 Sep 2026 02:56:36 +0000</pubDate>
+    <dc:creator>example-user</dc:creator>
+    <guid isPermaLink="false">900705 at https://www.procurement.gov.ki</guid>
+    </item>
+
+  </channel>
+</rss>

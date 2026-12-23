@@ -1,0 +1,787 @@
+{
+ "uri": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages?stages=tender&updatedFrom=2026-10-06T00:00:00&limit=100&updatedTo=2026-10-09T07:12:53",
+ "version": "1.1",
+ "extensions": [
+  "https://standard.open-contracting.org/profiles/eu/latest/en/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_amendment_rationale_classifications_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_contract_completion_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_documentation_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_suitability_extension/master/extension.json",
+  "https://raw.githubusercontent.com/portaledcahn/ocds_Links_extension/main/extension.json",
+  "https://raw.githubusercontent.com/cabinetoffice/ocds_uk_extension/main/extension.json"
+ ],
+ "publishedDate": "2026-10-08T15:04:26+01:00",
+ "publisher": {
+  "name": "Cabinet Office",
+  "scheme": "GB-GOR",
+  "uid": "D2",
+  "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+ },
+ "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+ "releases": [
+  {
+   "ocid": "ocds-h6vhtk-06d162",
+   "id": "095302-2026",
+   "date": "2026-10-08T15:04:26+01:00",
+   "tag": [
+    "tender"
+   ],
+   "description": "(SC Ref:845266)",
+   "initiationType": "tender",
+   "tender": {
+    "id": "LR3-208-2026",
+    "legalBasis": {
+     "id": "32014L0024",
+     "scheme": "CELEX"
+    },
+    "title": "Microbiology Services Managed Service Contract",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "71900000",
+     "description": "Laboratory services"
+    },
+    "mainProcurementCategory": "services",
+    "description": "NHS Lothian seeks next-generation automated laboratory solution delivered on a managed services basis for diagnostic and laboratory services at Royal Infirmary of Edinburgh.\nThe scope of the contract is an integrated Microbiology laboratory managed Services contract (“MSC”) providing service management to meet all regulatory requirements, integrated IT firmware, major analysers, reagents and consumables to deliver the majority of the test repertoire.",
+    "value": {
+     "amount": 3000000,
+     "currency": "GBP"
+    },
+    "lots": [
+     {
+      "id": "1",
+      "description": "NHS Lothian seeks the provision of integrated Microbiology laboratory managed services to deliver the Core Services, including integrated MALDI ToF and advanced digital automation, for laboratory located at Royal Infirmary of Edinburgh.\nThe scope of the MSC will include the provision of optional Conventional Microbiology laboratory and antimicrobial susceptibility testing services. The procurement documents will detail the basis on which these optional services may be instructed by NHS Lothian.\nThe successful economic operator will be responsible for the provision, implementation, calibration, commissioning and maintenance of all equipment necessary to deliver the MSC and for provision of all consumables used in connection therewith. It is intended an award will be made to one successful economic operator who will assume full responsibility for provision of all the managed services to NHS Lothian. The successful economic operator shall be solely responsible for effecting any sub-contracting or collaborative arrangements required with other suppliers to allow the successful economic operator to meet this commitment. Additional information: Economic operators may be excluded from this competition if they are in any of the situations referred to in regulation 58 of the Public Contracts (Scotland) Regulations 2015.",
+      "awardCriteria": {
+       "criteria": [
+        {
+         "name": "Technical",
+         "type": "quality",
+         "description": "80"
+        },
+        {
+         "type": "price",
+         "description": "20"
+        }
+       ]
+      },
+      "contractPeriod": {
+       "durationInDays": 3600
+      },
+      "hasRenewal": true,
+      "renewal": {
+       "description": "Extension of the term of the contract up to a maximum of 24 months will be at the discretion of NHS Lothian."
+      },
+      "submissionTerms": {
+       "variantPolicy": "notAllowed"
+      },
+      "hasOptions": true,
+      "options": {
+       "description": "The procurement documents shall detail the optional laboratory testing services which NHS Lothian shall be entitled to instruct over the\nterm of the MSC and detail the basis upon which these services may be purchased by NHS Lothian."
+      },
+      "status": "active"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "additionalClassifications": [
+       {
+        "scheme": "CPV",
+        "id": "71900000",
+        "description": "Laboratory services"
+       }
+      ],
+      "deliveryAddresses": [
+       {
+        "region": "UKM75"
+       }
+      ],
+      "deliveryLocation": {
+       "description": "Royal Infirmary of Edinburgh"
+      },
+      "relatedLot": "1"
+     }
+    ],
+    "submissionMethod": [
+     "electronicSubmission"
+    ],
+    "submissionMethodDetails": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/esop/pts-host/public/pts/web/login.html",
+    "selectionCriteria": {
+     "criteria": [
+      {
+       "type": "suitability",
+       "description": "If required by the member state, Economic Operators are required to be enrolled in the relevant professional or trade registers within the country in which they are established.",
+       "appliesTo": [
+        "supplier"
+       ]
+      },
+      {
+       "type": "economic",
+       "description": "This section refers to Part 4B of the SPD and covers questions 4B.1.1– 4B.6 of the SPD:\n4B.1.2 Economic operators will be required to have an average yearly turnover of a minimum of 6 million GBP for the last 3 years.\n4B.2.2 Economic operators will be required to have an average yearly turnover of a minimum of 4 million GBP in the business area covered by the contract for the last 3 years.\n4B.4 Economic operators will be required to provide the following financial ratios for the same 3 year period as 4B.1.2.:\n- Current Ratio (>1 expected)\nThis ratio is requested for information only and will be used to compare finances across the sector as well as to assess the economic operators’ financial strength and security. In some cases this review may lead to an additional request for further financial information to help clarify any potential issues raised.\n4B.5 It is a requirement of this contract that economic operators hold, or can commit to obtain, prior to the commencement of any subsequently awarded contract, the types and levels of insurance indicated below:\nProfessional Risk Indemnity: 6 million GBP\nEmployer's (Compulsory) Liability: 5 million GBP\nPublic Liability: 6 million GBP\nProduct Liability: 6 million GBP\nFor further guidance on Employers (Compulsory) Liability Insurance see\nhttp://www.hse.gov.uk/pubns/hse40.pdf",
+       "appliesTo": [
+        "supplier"
+       ]
+      },
+      {
+       "type": "technical",
+       "description": "Economic operators will be required to provide examples of similar services carried out during the past three years that demonstrate experience to deliver the services described in the Section II.2.4 of this Contract Notice which are similar in size, value and complexity.\nEconomic operator’s examples should include but are not limited to the following details in their service provision examples:\n- Detailed description of the services delivered;\n- Contract value\n- Contract period\n- Complexity of the managed services contract\n- Contact details of a reference (this may be used for information purposes only)\nEconomic operators are required to provide details of the technicians or technical bodies the economic operator can call upon, especially those responsible for quality control, and demonstrate that they have sufficient service engineers, technical support, IT and contract managers to oversee and maintain quality standards and KPIs to perform the contract as described in Section II.2.4 of this contract notice.\nEconomic operators are required to provide examples of the supply chain management and supplies tracking systems likely to be utilised in the supply of the services, e.g. with 3rd party supplier, stock/IT systems utilised, logistics arrangements, and average lead times, used by them to deliver the types of requirements detailed in Section II.2.4 of this Contract Notice.",
+       "appliesTo": [
+        "supplier"
+       ]
+      }
+     ]
+    },
+    "otherRequirements": {
+     "requiresStaffNamesAndQualifications": true
+    },
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "coveredBy": [
+     "GPA"
+    ],
+    "tenderPeriod": {
+     "endDate": "2026-10-23T12:00:00+01:00"
+    },
+    "submissionTerms": {
+     "languages": [
+      "en"
+     ],
+     "bidValidityPeriod": {
+      "durationInDays": 300
+     }
+    },
+    "awardPeriod": {
+     "startDate": "2026-12-11T12:00:00Z"
+    },
+    "bidOpening": {
+     "date": "2026-12-11T12:00:00Z"
+    },
+    "hasRecurrence": false,
+    "contractTerms": {
+     "hasElectronicOrdering": true,
+     "electronicInvoicingPolicy": "allowed",
+     "hasElectronicPayment": true
+    }
+   },
+   "parties": [
+    {
+     "name": "Lothian Health Board",
+     "id": "GB-FTS-185127",
+     "identifier": {
+      "legalName": "Lothian Health Board"
+     },
+     "address": {
+      "streetAddress": "Waverley Court, 4 East Market Street",
+      "locality": "Edinburgh",
+      "region": "UKM75",
+      "postalCode": "EH8 8BG",
+      "countryName": "United Kingdom"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "telephone": "REDACTED",
+      "email": "REDACTED",
+      "url": "https://www.publictendersscotland.publiccontractsscotland.gov.uk/esop/pts-host/public/pts/web/login.html"
+     },
+     "roles": [
+      "buyer",
+      "centralPurchasingBody"
+     ],
+     "details": {
+      "url": "http://www.nhslothian.scot",
+      "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00326",
+      "classifications": [
+       {
+        "scheme": "TED_CA_TYPE",
+        "id": "BODY_PUBLIC",
+        "description": "Body governed by public law"
+       },
+       {
+        "scheme": "COFOG",
+        "id": "07",
+        "description": "Health"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Edinburgh Sheriff Court and Justice of the Peace Court",
+     "id": "GB-FTS-675",
+     "identifier": {
+      "legalName": "Edinburgh Sheriff Court and Justice of the Peace Court"
+     },
+     "address": {
+      "streetAddress": "27 Chambers Street",
+      "locality": "Edinburgh",
+      "postalCode": "EH1 1LB",
+      "countryName": "United Kingdom"
+     },
+     "roles": [
+      "reviewBody"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-FTS-185127",
+    "name": "Lothian Health Board"
+   },
+   "links": [
+    {
+     "rel": "canonical",
+     "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000845266"
+    }
+   ],
+   "language": "en"
+  },
+  {
+   "ocid": "ocds-h6vhtk-0783f4",
+   "id": "095300-2026",
+   "date": "2026-10-08T15:02:06+01:00",
+   "tag": [
+    "tender"
+   ],
+   "description": "Economic operators may be excluded from this competition if they are in any of the situations referred to in regulation 58 of the Public Contracts (Scotland) Regulations 2015.\nTenderers must not contact anyone at the Local Authority directly in relation to this tender exercise, doing so may result in your exclusion from any further part in the process.\nAll questions must be raised using the Question & Answer facility within this notice.\nNOTE: To register your interest in this notice and obtain any additional information please visit the Public Contracts Scotland Web Site at https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=845186.\nThe buyer has indicated that it will accept electronic responses to this notice via the Postbox facility. A user guide is available at https://www.publiccontractsscotland.gov.uk/sitehelp/help_guides.aspx.\nSuppliers are advised to allow adequate time for uploading documents and to dispatch the electronic response well in advance of the closing time to avoid any last minute problems.\nCommunity benefits are included in this requirement. For more information see: https://www.gov.scot/policies/public-sector-procurement/community-benefits-in-procurement/\nA summary of the expected community benefits has been provided as follows:\nAll Tenderers must sign schedule 8 - Community Benefits for Lot 1 and/or schedule 9 - Community Benefits for Lot 2 as a commitment to engage with Midlothian Council to identify and deliver community benefits to make positive contributions to people living in Midlothian.\nThe successful Tenderer is required as part of their contract to provide community benefits in compliance with Midlothian Council requirements as set out in schedule 8 - Community Benefits for Lot 1 and/or schedule 9 - Community Benefits for Lot 2.\n(SC Ref:845186)\nDownload the ESPD document here: https://www.publiccontractsscotland.gov.uk/ESPD/ESPD_Download.aspx?id=845186",
+   "initiationType": "tender",
+   "tender": {
+    "id": "MID/25/12",
+    "legalBasis": {
+     "id": "32014L0024",
+     "scheme": "CELEX"
+    },
+    "title": "Supply, Delivery, Installation and Disposal of Scottish Welfare Fund Items",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "39140000",
+     "description": "Domestic furniture"
+    },
+    "mainProcurementCategory": "goods",
+    "description": "Midlothian Council seeks to establish a framework for the supply, delivery, installation and disposal of domestic furniture and furnishings, including white goods to various types of domestic dwellings in Midlothian. The supply of goods is to meet the needs of the applicants of the Scottish Welfare Community Care Grant. The requirements will be tendered in the following Lots:\nLot 1: New Furniture\nLot 2: Reuse Furniture\nThe Contractor will have to ensure accessibility for all awarded applicants of the Scottish Welfare Community Care Grant to view the goods on offer. For example, physical and in-person viewing, digital and online viewing, etc.\nTenderers are invited to submit a tender response for one or both lots.",
+    "value": {
+     "amount": 1800000,
+     "currency": "GBP"
+    },
+    "lotDetails": {
+     "maximumLotsBidPerSupplier": Infinity
+    },
+    "lots": [
+     {
+      "id": "1",
+      "title": "New Furniture",
+      "description": "This lot is for the supply, delivery, installation and disposal of new domestic furniture and furnishings to various types of domestic dwellings in Midlothian. The supply of goods is for the requirements under the Scottish Welfare Fund.\nAll domestic style dwellings will be covered and any other premises that the Council deems appropriate for the provision of these goods.\nThe Contractor will have to ensure accessibility for all awarded applicants of the Scottish Welfare Community Care Grant to view the goods on offer. For example, physical and in-person viewing, digital and online viewing, etc.\nThe Contractor will be required to ensure sufficient quality of goods supplied (and related services delivered).",
+      "awardCriteria": {
+       "criteria": [
+        {
+         "name": "Quality",
+         "type": "quality",
+         "description": "30%"
+        },
+        {
+         "type": "price",
+         "description": "70%"
+        }
+       ]
+      },
+      "value": {
+       "amount": 1620000,
+       "currency": "GBP"
+      },
+      "contractPeriod": {
+       "durationInDays": 1080
+      },
+      "hasRenewal": true,
+      "renewal": {
+       "description": "12 months extension."
+      },
+      "submissionTerms": {
+       "variantPolicy": "notAllowed"
+      },
+      "hasOptions": false,
+      "status": "active"
+     },
+     {
+      "id": "2",
+      "title": "Reuse Furniture",
+      "description": "This lot is for the supply, delivery, installation and disposal of reuse domestic furniture and furnishings to various types of dwellings in Midlothian. The supply of goods is for the requirements under the Scottish Welfare Fund.\nAll domestic dwellings will be covered and any other premises that the Council deems appropriate for the provision of these goods.\nThe Contractor will have to ensure accessibility for all awarded applicants of the Scottish Welfare Community Care Grant to view the goods on offer. For example, physical and in-person viewing, digital and online viewing, etc.\nThe Contractor will be required to ensure sufficient quality and safety of goods supplied (and related services delivered).",
+      "awardCriteria": {
+       "criteria": [
+        {
+         "name": "Quality",
+         "type": "quality",
+         "description": "40%"
+        },
+        {
+         "type": "price",
+         "description": "60%"
+        }
+       ]
+      },
+      "value": {
+       "amount": 180000,
+       "currency": "GBP"
+      },
+      "contractPeriod": {
+       "durationInDays": 1080
+      },
+      "hasRenewal": true,
+      "renewal": {
+       "description": "12 months extension."
+      },
+      "submissionTerms": {
+       "variantPolicy": "notAllowed"
+      },
+      "hasOptions": false,
+      "status": "active"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "additionalClassifications": [
+       {
+        "scheme": "CPV",
+        "id": "39100000",
+        "description": "Furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39141000",
+        "description": "Kitchen furniture and equipment"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143000",
+        "description": "Bedroom, dining room and living-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143100",
+        "description": "Bedroom furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143200",
+        "description": "Dining-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143300",
+        "description": "Living-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39700000",
+        "description": "Domestic appliances"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39721100",
+        "description": "Domestic cooking appliances"
+       },
+       {
+        "scheme": "CPV",
+        "id": "44112200",
+        "description": "Floor coverings"
+       }
+      ],
+      "deliveryAddresses": [
+       {
+        "region": "UKM73"
+       }
+      ],
+      "deliveryLocation": {
+       "description": "Midlothian"
+      },
+      "relatedLot": "1"
+     },
+     {
+      "id": "2",
+      "additionalClassifications": [
+       {
+        "scheme": "CPV",
+        "id": "39100000",
+        "description": "Furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39141000",
+        "description": "Kitchen furniture and equipment"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143000",
+        "description": "Bedroom, dining room and living-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143100",
+        "description": "Bedroom furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143200",
+        "description": "Dining-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39143300",
+        "description": "Living-room furniture"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39700000",
+        "description": "Domestic appliances"
+       },
+       {
+        "scheme": "CPV",
+        "id": "39721100",
+        "description": "Domestic cooking appliances"
+       },
+       {
+        "scheme": "CPV",
+        "id": "44112200",
+        "description": "Floor coverings"
+       }
+      ],
+      "deliveryAddresses": [
+       {
+        "region": "UKM73"
+       }
+      ],
+      "deliveryLocation": {
+       "description": "Midlothian"
+      },
+      "relatedLot": "2"
+     }
+    ],
+    "submissionMethod": [
+     "electronicSubmission"
+    ],
+    "submissionMethodDetails": "http://www.publiccontractsscotland.gov.uk",
+    "selectionCriteria": {
+     "criteria": [
+      {
+       "type": "economic",
+       "description": "Financial Viability Test\nThe financial information will be evaluated using the Midlothian Council Financial Viability Test, please see Appendix 1.\nThe Tenderer will be require to submit evidence in the form of their audited accounts or equivalent for the most recent 2 years (2 sets of signed, audited accounts), along with details of any significant changes since the last year end.",
+       "appliesTo": [
+        "supplier"
+       ]
+      }
+     ]
+    },
+    "documents": [
+     {
+      "documentType": "technicalSelectionCriteria",
+      "id": "technical"
+     }
+    ],
+    "contractTerms": {
+     "performanceTerms": "This contract will be subject to Midlothian Council Terms & Conditions.",
+     "hasElectronicOrdering": true,
+     "electronicInvoicingPolicy": "allowed",
+     "hasElectronicPayment": true
+    },
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "techniques": {
+     "hasFrameworkAgreement": true,
+     "frameworkAgreement": {
+      "maximumParticipants": Infinity
+     }
+    },
+    "coveredBy": [
+     "GPA"
+    ],
+    "tenderPeriod": {
+     "endDate": "2026-11-10T12:00:00Z"
+    },
+    "submissionTerms": {
+     "languages": [
+      "en"
+     ]
+    },
+    "awardPeriod": {
+     "startDate": "2026-11-10T12:00:00Z"
+    },
+    "bidOpening": {
+     "date": "2026-11-10T12:00:00Z"
+    },
+    "hasRecurrence": true,
+    "recurrence": {
+     "description": "Any future tender opportunities are likely to be published approximately 6 months before the end of the framework."
+    }
+   },
+   "parties": [
+    {
+     "name": "Midlothian Council",
+     "id": "GB-FTS-183473",
+     "identifier": {
+      "legalName": "Midlothian Council"
+     },
+     "address": {
+      "streetAddress": "Fairfield House, 8 Lothian Road",
+      "locality": "Dalkeith",
+      "region": "UKM73",
+      "postalCode": "EH22 3AA",
+      "countryName": "United Kingdom"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "telephone": "REDACTED",
+      "email": "REDACTED",
+      "url": "http://www.publiccontractsscotland.gov.uk"
+     },
+     "roles": [
+      "buyer",
+      "centralPurchasingBody"
+     ],
+     "details": {
+      "url": "http://www.midlothian.gov.uk",
+      "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA00336",
+      "classifications": [
+       {
+        "scheme": "TED_CA_TYPE",
+        "id": "REGIONAL_AUTHORITY",
+        "description": "Regional or local authority"
+       },
+       {
+        "scheme": "COFOG",
+        "id": "01",
+        "description": "General public services"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Edinburgh Sheriff Court",
+     "id": "GB-FTS-809",
+     "identifier": {
+      "legalName": "Edinburgh Sheriff Court"
+     },
+     "address": {
+      "streetAddress": "Sheriff Court House, 27 Chambers Street",
+      "locality": "Edinburgh",
+      "postalCode": "EH1 1LB",
+      "countryName": "United Kingdom"
+     },
+     "contactPoint": {
+      "telephone": "REDACTED"
+     },
+     "roles": [
+      "reviewBody"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-FTS-183473",
+    "name": "Midlothian Council"
+   },
+   "links": [
+    {
+     "rel": "canonical",
+     "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000845186"
+    }
+   ],
+   "language": "en"
+  },
+  {
+   "ocid": "ocds-h6vhtk-0783b3",
+   "id": "095180-2026",
+   "date": "2026-10-08T12:51:53+01:00",
+   "tag": [
+    "tender"
+   ],
+   "description": "NOTE: To register your interest in this notice and obtain any additional information please visit the Public Contracts Scotland Web Site at https://www.publiccontractsscotland.gov.uk/Search/Search_Switch.aspx?ID=845164.\nThe buyer has indicated that it will accept electronic responses to this notice via the Postbox facility. A user guide is available at https://www.publiccontractsscotland.gov.uk/sitehelp/help_guides.aspx.\nSuppliers are advised to allow adequate time for uploading documents and to dispatch the electronic response well in advance of the closing time to avoid any last minute problems.\n(SC Ref:845164)\nDownload the ESPD document here: https://www.publiccontractsscotland.gov.uk/ESPD/ESPD_Download.aspx?id=845164",
+   "initiationType": "tender",
+   "tender": {
+    "id": "Proc 263443",
+    "legalBasis": {
+     "id": "32014L0024",
+     "scheme": "CELEX"
+    },
+    "title": "Supply and Delivery of Laser Cameras",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "38296000",
+     "description": "Surveying instruments"
+    },
+    "mainProcurementCategory": "goods",
+    "description": "Supply and Delivery of Laser Cameras",
+    "lots": [
+     {
+      "id": "1",
+      "description": "Supply and Delivery of Laser Cameras",
+      "awardCriteria": {
+       "criteria": [
+        {
+         "name": "Quality",
+         "type": "quality",
+         "description": "40"
+        },
+        {
+         "type": "price",
+         "description": "60"
+        }
+       ]
+      },
+      "contractPeriod": {
+       "durationInDays": 720
+      },
+      "hasRenewal": true,
+      "renewal": {
+       "description": "2 x 1 year extensions will be available"
+      },
+      "submissionTerms": {
+       "variantPolicy": "notAllowed"
+      },
+      "hasOptions": false,
+      "status": "active"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "additionalClassifications": [
+       {
+        "scheme": "CPV",
+        "id": "38296000",
+        "description": "Surveying instruments"
+       }
+      ],
+      "deliveryAddresses": [
+       {
+        "region": "UKM"
+       }
+      ],
+      "relatedLot": "1"
+     }
+    ],
+    "submissionMethod": [
+     "electronicSubmission"
+    ],
+    "submissionMethodDetails": "http://www.publiccontractsscotland.gov.uk",
+    "selectionCriteria": {
+     "criteria": [
+      {
+       "type": "suitability",
+       "description": "as per ITT",
+       "appliesTo": [
+        "supplier"
+       ]
+      }
+     ]
+    },
+    "documents": [
+     {
+      "documentType": "economicSelectionCriteria",
+      "id": "economic"
+     },
+     {
+      "documentType": "technicalSelectionCriteria",
+      "id": "technical"
+     }
+    ],
+    "contractTerms": {
+     "performanceTerms": "As per ITT",
+     "hasElectronicOrdering": true,
+     "electronicInvoicingPolicy": "allowed",
+     "hasElectronicPayment": true
+    },
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "coveredBy": [
+     "GPA"
+    ],
+    "tenderPeriod": {
+     "endDate": "2026-11-09T12:00:00Z"
+    },
+    "submissionTerms": {
+     "languages": [
+      "en"
+     ]
+    },
+    "awardPeriod": {
+     "startDate": "2026-11-09T12:30:00Z"
+    },
+    "bidOpening": {
+     "date": "2026-11-09T12:30:00Z",
+     "address": {
+      "streetAddress": "online"
+     }
+    },
+    "hasRecurrence": false
+   },
+   "parties": [
+    {
+     "name": "Scottish Police Authority",
+     "id": "GB-FTS-163120",
+     "identifier": {
+      "legalName": "Scottish Police Authority"
+     },
+     "address": {
+      "streetAddress": "2 French Street, Dalmarnock",
+      "locality": "Glasgow",
+      "region": "UKM",
+      "postalCode": "G40 4EH",
+      "countryName": "United Kingdom"
+     },
+     "contactPoint": {
+      "telephone": "REDACTED",
+      "email": "REDACTED",
+      "url": "http://www.publiccontractsscotland.gov.uk"
+     },
+     "roles": [
+      "buyer"
+     ],
+     "details": {
+      "url": "http://www.spa.police.uk",
+      "buyerProfile": "https://www.publiccontractsscotland.gov.uk/search/Search_AuthProfile.aspx?ID=AA19762",
+      "classifications": [
+       {
+        "scheme": "TED_CA_TYPE",
+        "id": "BODY_PUBLIC",
+        "description": "Body governed by public law"
+       },
+       {
+        "scheme": "COFOG",
+        "id": "03",
+        "description": "Public order and safety"
+       }
+      ]
+     }
+    },
+    {
+     "name": "Glasgow Sheriff Court",
+     "id": "GB-FTS-2553",
+     "identifier": {
+      "legalName": "Glasgow Sheriff Court"
+     },
+     "address": {
+      "streetAddress": "1 Carlton Place",
+      "locality": "Glasgow",
+      "postalCode": "G5 9DA",
+      "countryName": "United Kingdom"
+     },
+     "roles": [
+      "reviewBody"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-FTS-163120",
+    "name": "Scottish Police Authority"
+   },
+   "links": [
+    {
+     "rel": "canonical",
+     "href": "https://api.publiccontractsscotland.gov.uk/v1/Notice?id=ocds-r6ebe6-0000845164"
+    }
+   ],
+   "language": "en"
+  }
+ ]
+}

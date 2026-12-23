@@ -1,0 +1,810 @@
+{
+ "uri": "https://www.contractsfinder.service.gov.uk/Published/Notices/OCDS/Search?stages=tender&publishedFrom=2026-10-06&limit=100&publishedTo=2026-10-09T07:12:56+01:00",
+ "version": "1.1",
+ "extensions": [
+  "https://standard.open-contracting.org/profiles/eu/master/en/extension.json",
+  "https://raw.githubusercontent.com/portaledcahn/ocds_tenderDatePublished_extension/master/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_budget_breakdown_extension/master/extension.json",
+  "https://raw.githubusercontent.com/Crown-Commercial-Service/ocds_awards_datePublished_extension/main/extension.json",
+  "https://raw.githubusercontent.com/Crown-Commercial-Service/ocds_partyDetails_vcse_extension/main/extension.json",
+  "https://raw.githubusercontent.com/Crown-Commercial-Service/ocds_tender_suitability_extension/main/extension.json",
+  "https://raw.githubusercontent.com/open-contracting-extensions/ocds_pagination_extension/master/extension.json"
+ ],
+ "publishedDate": "2026-10-08T16:33:23+01:00",
+ "publisher": {
+  "name": "Cabinet Office",
+  "scheme": "GB-GOR",
+  "uid": "D2",
+  "uri": "https://www.gov.uk/government/organisations/cabinet-office"
+ },
+ "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+ "publicationPolicy": "https://www.gov.uk/government/publications/open-contracting",
+ "releases": [
+  {
+   "ocid": "ocds-b5fd17-c4da7d4e-9b80-4024-a556-7954dfead045",
+   "id": "c56a2304-3495-4771-80c4-f6596cbabd45-917165",
+   "language": "en",
+   "date": "2026-10-08T16:33:22+01:00",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "tender": {
+    "id": "20261008163318-72814",
+    "title": "Non-Planar Surface Characterisation and Swabbing Using the Spot Robot",
+    "description": "The Contractor's scope shall include the design, development, functional demonstration, and delivery (including all required testing, verification, and documentation) of the Spot software suite for surface characterisation and swabbing.",
+    "datePublished": "2026-10-08T16:33:22+01:00",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "72262000",
+     "description": "Software development services"
+    },
+    "additionalClassifications": [
+     {
+      "scheme": "CPV",
+      "id": "72230000",
+      "description": "Custom software development services"
+     },
+     {
+      "scheme": "CPV",
+      "id": "73120000",
+      "description": "Experimental development services"
+     },
+     {
+      "scheme": "CPV",
+      "id": "73430000",
+      "description": "Test and evaluation"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "deliveryAddresses": [
+       {
+        "countryName": "British Oversea Territories"
+       },
+       {
+        "countryName": "Channel Islands"
+       },
+       {
+        "countryName": "Europe"
+       },
+       {
+        "countryName": "Isle of Man"
+       },
+       {
+        "countryName": "Rest of the World"
+       },
+       {
+        "countryName": "United Kingdom"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "tenderPeriod": {
+     "endDate": "2026-10-29T12:00:00Z"
+    },
+    "contractPeriod": {
+     "startDate": "2026-10-30T00:00:00Z",
+     "endDate": "2026-10-31T23:59:59Z"
+    },
+    "suitability": {
+     "sme": true,
+     "vcse": true
+    },
+    "mainProcurementCategory": "services",
+    "documents": [
+     {
+      "id": "1",
+      "documentType": "tenderNotice",
+      "description": "Opportunity notice on Contracts Finder",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/c56a2304-3495-4771-80c4-f6596cbabd45",
+      "datePublished": "2026-10-08T16:33:22+01:00",
+      "format": "text/html",
+      "language": "en"
+     },
+     {
+      "id": "2",
+      "description": "Additional data",
+      "url": "https://uk.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=109835&B=UKAEA"
+     },
+     {
+      "id": "3",
+      "description": "User / Company",
+      "url": "https://uk.eu-supply.com/ctm/Company/CompanyInformation/Index/72814"
+     }
+    ]
+   },
+   "parties": [
+    {
+     "id": "GB-CFS-313330",
+     "name": "UK Atomic Energy Authority",
+     "identifier": {
+      "legalName": "UK Atomic Energy Authority"
+     },
+     "address": {
+      "streetAddress": "Culham Science Centre",
+      "locality": "Oxfordshire",
+      "postalCode": "OX14 3DB",
+      "countryName": "ENG"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "email": "REDACTED"
+     },
+     "details": {
+      "url": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority"
+     },
+     "roles": [
+      "buyer"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-CFS-313330",
+    "name": "UK Atomic Energy Authority"
+   }
+  },
+  {
+   "ocid": "ocds-b5fd17-d6693d8e-d16d-419c-beaa-9fa1d5432287",
+   "id": "83d37637-0fb5-4370-9b4e-53882b62a218-917038",
+   "language": "en",
+   "date": "2026-10-08T08:10:07+01:00",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "tender": {
+    "id": "C4N120689773",
+    "title": "BBV HS2 MWCC NORTH - Fire Engineer Services",
+    "description": "BBV is seeking a company to undertake Fire Engineer Services across key MWCC North HS2 assets. \r\n      \r\n      The scope includes design reviews, inspections, compliance assessments, and certification of passive fire protection systems, including fire strategy reviews, compartmentation and fire stopping assessments, site inspections, compliance reporting, and handover support throughout the design and construction phases. Experience delivering fire engineering services on major infrastructure, rail, or similarly complex projects is preferred.",
+    "datePublished": "2026-10-08T08:10:07+01:00",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "51700000",
+     "description": "Installation services of fire protection equipment"
+    },
+    "additionalClassifications": [
+     {
+      "scheme": "CPV",
+      "id": "45343220",
+      "description": "Fire-extinguishers installation work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45343100",
+      "description": "Fireproofing work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "75251110",
+      "description": "Fire-prevention services"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45343000",
+      "description": "Fire-prevention installation works"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "deliveryAddresses": [
+       {
+        "countryName": "British Oversea Territories"
+       },
+       {
+        "countryName": "Channel Islands"
+       },
+       {
+        "countryName": "Europe"
+       },
+       {
+        "countryName": "Isle of Man"
+       },
+       {
+        "countryName": "Rest of the World"
+       },
+       {
+        "countryName": "United Kingdom"
+       }
+      ]
+     }
+    ],
+    "minValue": {
+     "amount": 1000000,
+     "currency": "GBP"
+    },
+    "value": {
+     "amount": 2500000,
+     "currency": "GBP"
+    },
+    "procurementMethodDetails": "",
+    "tenderPeriod": {
+     "endDate": "2026-10-16T12:00:00+01:00"
+    },
+    "contractPeriod": {
+     "startDate": "2027-03-01T00:00:00Z",
+     "endDate": "2028-03-30T23:59:59+01:00"
+    },
+    "suitability": {
+     "sme": false,
+     "vcse": false
+    },
+    "mainProcurementCategory": "goods",
+    "documents": [
+     {
+      "id": "1",
+      "documentType": "tenderNotice",
+      "description": "Opportunity notice on Contracts Finder",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/83d37637-0fb5-4370-9b4e-53882b62a218",
+      "datePublished": "2026-10-08T08:10:07+01:00",
+      "format": "text/html",
+      "language": "en"
+     },
+     {
+      "id": "2",
+      "documentType": "tenderNotice",
+      "description": "Please follow this link to view the notice.",
+      "url": "https://www.competefor.co.uk/business/viewOpportunityDetailsSupplier.html?id=120689776"
+     }
+    ]
+   },
+   "parties": [
+    {
+     "id": "GB-CFS-189390",
+     "name": "Balfour Beatty Vinci HS2",
+     "identifier": {
+      "legalName": "Balfour Beatty Vinci HS2"
+     },
+     "address": {
+      "streetAddress": "BBV HS2 Offices, 11 Brindley place",
+      "locality": "Birmingham",
+      "postalCode": "B1 2LP",
+      "countryName": "UK"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "email": "REDACTED",
+      "telephone": "REDACTED"
+     },
+     "roles": [
+      "buyer"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-CFS-189390",
+    "name": "Balfour Beatty Vinci HS2"
+   }
+  },
+  {
+   "ocid": "ocds-b5fd17-6c51d426-d3da-430e-a3ae-04cc6f4bef70",
+   "id": "49e986f0-e867-4d68-8b8c-d9120e633d16-916936",
+   "language": "en",
+   "date": "2026-10-07T11:46:46+01:00",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "tender": {
+    "id": "LBBRENT001-DN832089-10152144",
+    "title": "Adobe Licenses for the London Borough of Lewisham",
+    "description": "Shared Technology Services are seeking quotes on behalf of the London Borough of Lewisham for the below Adobe Licenses which are due for renewal 25th December 2026. \r\nAdobe Pro \r\nAdobe Standard \r\nCreative Cloud \r\nIllustrator \r\nInDesign \r\nPhotoshop \r\nPremiere Pro - Pro edition\r\n\r\nThe opportunity can be found using the below link:\r\nhttps://procontract.due-north.com/RFx/RFxSummary?rfxId=b1e6e078-39c2-f111-813c-005056b64545&projectId=135d3140-39c2-f111-813c-005056b64545\r\n",
+    "datePublished": "2026-10-07T11:46:46+01:00",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "72000000",
+     "description": "IT services: consulting, software development, Internet and support"
+    },
+    "items": [
+     {
+      "id": "1",
+      "deliveryAddresses": [
+       {
+        "countryName": "United Kingdom"
+       }
+      ]
+     }
+    ],
+    "minValue": {
+     "amount": 25000,
+     "currency": "GBP"
+    },
+    "value": {
+     "amount": 55000,
+     "currency": "GBP"
+    },
+    "procurementMethod": "limited",
+    "procurementMethodDetails": "Competitive quotation (below threshold)",
+    "tenderPeriod": {
+     "endDate": "2026-11-13T12:00:00Z"
+    },
+    "contractPeriod": {
+     "startDate": "2026-12-25T00:00:00Z",
+     "endDate": "2027-12-24T23:59:59Z"
+    },
+    "suitability": {
+     "sme": true,
+     "vcse": false
+    },
+    "mainProcurementCategory": "goods",
+    "documents": [
+     {
+      "id": "1",
+      "documentType": "tenderNotice",
+      "description": "Opportunity notice on Contracts Finder",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/49e986f0-e867-4d68-8b8c-d9120e633d16",
+      "datePublished": "2026-10-07T11:46:46+01:00",
+      "format": "text/html",
+      "language": "en"
+     }
+    ]
+   },
+   "parties": [
+    {
+     "id": "GB-CFS-66340",
+     "name": "London Borough of Brent",
+     "identifier": {
+      "legalName": "London Borough of Brent"
+     },
+     "address": {
+      "streetAddress": "Brent Civic Centre",
+      "locality": "Wembley",
+      "postalCode": "HA9 0FJ",
+      "countryName": "United Kingdom"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "email": "REDACTED",
+      "telephone": "REDACTED"
+     },
+     "details": {
+      "url": "http://www.brent.gov.uk/"
+     },
+     "roles": [
+      "buyer"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-CFS-66340",
+    "name": "London Borough of Brent"
+   }
+  },
+  {
+   "ocid": "ocds-b5fd17-fd2ed505-037d-44d9-8f21-822a7f6577c2",
+   "id": "6c9bc3b0-a6c1-4686-982d-a8b85fe75838-916862",
+   "language": "en",
+   "date": "2026-10-07T09:15:03+01:00",
+   "tag": [
+    "tender"
+   ],
+   "initiationType": "tender",
+   "tender": {
+    "id": "TD2340-16006",
+    "title": "TD2340 - Framework for Highways Services",
+    "description": "The Council is seeking to establish a multi-supplier Highways Framework Agreement to support the delivery of highway maintenance, improvement, construction, specialist services, materials supply, plant hire and associated activities across the highway network and related infrastructure.\r\n\r\nThe Framework will provide a compliant and flexible route to market for planned and reactive works and services and will be divided into the following 11 lots:\r\n\r\nLot 1 - Road Markings & High Friction Surfacing\r\nLot 2 - Road Restraint Systems\r\nLot 3 - Temporary Traffic Management\r\nLot 4 - Traffic Signals\r\nLot 5 - Multi-Disciplined\r\nLot 6 - Carriageway Maintenance\r\nLot 7 - Carriageway and Footway Surface Treatments\r\nLot 8 - Hire of Equipment (with/without Operators)\r\nLot 9 - Haulage with Driver\r\nLot 10 - Supply of Asphalt\r\nLot 11 - Highways Resource Support\r\n\r\nThe Framework has an estimated core value of £72 million over its full term. In anticipation of Local Government Reorganisation (LGR), the Council reserves the right to vary the scope, value and volume of services procured through the Framework. Should additional requirements arise as a result of LGR, the total estimated Framework value may increase to a maximum of £108 million.\r\n\r\nThe values attributed to individual lots are indicative only and do not represent any guarantee of expenditure. Actual spend may vary between lots depending on operational requirements, available funding and any changes arising from LGR.\r\n\r\nCall-off contracts may include highway maintenance works, specialist highway services, traffic management, supply of materials, plant and equipment hire, haulage services and resource support. Requirements may range from small-scale reactive works to larger planned maintenance and capital improvement schemes.\r\n\r\nAppointment to the Framework does not guarantee any minimum value or volume of work. Call-off contracts may be awarded by direct award and/or further competition in accordance with the Framework terms and procurement documents.",
+    "datePublished": "2026-10-07T09:15:03+01:00",
+    "status": "active",
+    "classification": {
+     "scheme": "CPV",
+     "id": "45233000",
+     "description": "Construction, foundation and surface works for highways, roads"
+    },
+    "additionalClassifications": [
+     {
+      "scheme": "CPV",
+      "id": "45233100",
+      "description": "Construction work for highways, roads"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233110",
+      "description": "Motorway construction works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233120",
+      "description": "Road construction works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233121",
+      "description": "Main road construction works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233122",
+      "description": "Ring road construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233123",
+      "description": "Secondary road construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233124",
+      "description": "Trunk road construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233125",
+      "description": "Road junction construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233126",
+      "description": "Grade-separated junction construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233127",
+      "description": "T-junction construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233128",
+      "description": "Roundabout construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233129",
+      "description": "Crossroad construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233130",
+      "description": "Construction work for highways"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233131",
+      "description": "Construction work for elevated highways"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233139",
+      "description": "Highway maintenance work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233140",
+      "description": "Roadworks"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233141",
+      "description": "Road-maintenance works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233142",
+      "description": "Road-repair works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233144",
+      "description": "Overpass construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233150",
+      "description": "Traffic-calming works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233160",
+      "description": "Paths and other metalled surfaces"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233161",
+      "description": "Footpath construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233162",
+      "description": "Cycle path construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233200",
+      "description": "Various surface works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233210",
+      "description": "Surface work for highways"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233220",
+      "description": "Surface work for roads"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233221",
+      "description": "Road-surface painting work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233222",
+      "description": "Paving and asphalting works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233223",
+      "description": "Carriageway resurfacing works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233224",
+      "description": "Dual carriageway construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233225",
+      "description": "Single carriageway construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233226",
+      "description": "Access road construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233227",
+      "description": "Slip road construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233228",
+      "description": "Surface coating construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233229",
+      "description": "Verge maintenance work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233250",
+      "description": "Surfacing work except for roads"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233251",
+      "description": "Resurfacing works"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233252",
+      "description": "Surface work for streets"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233253",
+      "description": "Surface work for footpaths"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233260",
+      "description": "Pedestrian ways construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233261",
+      "description": "Pedestrian overpass construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233262",
+      "description": "Pedestrian zone construction work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233270",
+      "description": "Parking-lot-surface painting work"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233280",
+      "description": "Erection of road-barriers"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233290",
+      "description": "Installation of road signs"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233291",
+      "description": "Installation of bollards"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233292",
+      "description": "Installation of safety equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233293",
+      "description": "Installation of street furniture"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233294",
+      "description": "Installation of road signals"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233300",
+      "description": "Foundation work for highways, roads, streets and footpaths"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233310",
+      "description": "Foundation work for highways"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233320",
+      "description": "Foundation work for roads"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233330",
+      "description": "Foundation work for streets"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45233340",
+      "description": "Foundation work for footpaths"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316000",
+      "description": "Installation work of illumination and signalling systems"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316100",
+      "description": "Installation of outdoor illumination equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316110",
+      "description": "Installation of road lighting equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316200",
+      "description": "Installation of signalling equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316210",
+      "description": "Installation of traffic monitoring equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316211",
+      "description": "Installation of illuminated road signs"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316212",
+      "description": "Installation of traffic lights"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316213",
+      "description": "Installation of traffic guidance equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316220",
+      "description": "Installation of airport signalling equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45316230",
+      "description": "Installation of port signalling equipment"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45500000",
+      "description": "Hire of construction and civil engineering machinery and equipment with operator"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45510000",
+      "description": "Hire of cranes with operator"
+     },
+     {
+      "scheme": "CPV",
+      "id": "45520000",
+      "description": "Hire of earthmoving equipment with operator"
+     }
+    ],
+    "items": [
+     {
+      "id": "1",
+      "deliveryAddresses": [
+       {
+        "postalCode": "DE1 2FS"
+       },
+       {
+        "region": "East Midlands",
+        "countryName": "United Kingdom"
+       }
+      ]
+     }
+    ],
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure (above threshold)",
+    "tenderPeriod": {
+     "endDate": "2026-11-02T12:00:00Z"
+    },
+    "contractPeriod": {
+     "startDate": "2027-05-01T00:00:00+01:00",
+     "endDate": "2031-04-30T23:59:59+01:00"
+    },
+    "suitability": {
+     "sme": false,
+     "vcse": false
+    },
+    "mainProcurementCategory": "works",
+    "documents": [
+     {
+      "id": "1",
+      "documentType": "tenderNotice",
+      "description": "Opportunity notice on Contracts Finder",
+      "url": "https://www.contractsfinder.service.gov.uk/Notice/6c9bc3b0-a6c1-4686-982d-a8b85fe75838",
+      "datePublished": "2026-10-07T09:15:03+01:00",
+      "format": "text/html",
+      "language": "en"
+     },
+     {
+      "id": "2",
+      "description": "⭐ Click above to Apply (link to e-procurement portal)",
+      "url": "https://app.panacea-software.com/sourceeastmidlands/"
+     }
+    ]
+   },
+   "parties": [
+    {
+     "id": "GB-CFS-76643",
+     "name": "Derby City Council",
+     "identifier": {
+      "legalName": "Derby City Council"
+     },
+     "address": {
+      "streetAddress": "The Council House, Corporation Street",
+      "locality": "Derby",
+      "postalCode": "DE1 2FS",
+      "countryName": "England"
+     },
+     "contactPoint": {
+      "name": "REDACTED",
+      "email": "REDACTED"
+     },
+     "roles": [
+      "buyer"
+     ]
+    }
+   ],
+   "buyer": {
+    "id": "GB-CFS-76643",
+    "name": "Derby City Council"
+   }
+  }
+ ]
+}

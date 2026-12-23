@@ -1,0 +1,179 @@
+{
+ "notices": [
+  {
+   "deadline-receipt-request": [
+    "2026-10-16T12:00:00+02:00"
+   ],
+   "place-of-performance": [
+    "DE300",
+    "DEU",
+    "DE300",
+    "DEU"
+   ],
+   "deadline-receipt-tender-date-lot": [
+    "2026-10-16+02:00"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "692910-2026",
+   "classification-cpv": [
+    "71631450",
+    "71600000",
+    "71631450",
+    "71600000"
+   ],
+   "buyer-name": {
+    "deu": [
+     "Die Autobahn GmbH des Bundes"
+    ]
+   },
+   "publication-date": "2026-10-08+02:00",
+   "notice-title": {
+    "gle": "An Ghearmáin – Bridge-inspection services – Belastungsmonitoring BWIM (Bridge Weigh-In-Motion)",
+    "pol": "Niemcy – Usługi kontroli mostów – Belastungsmonitoring BWIM (Bridge Weigh-In-Motion)",
+    "deu": "Deutschland – Kontrolle von Brücken – Belastungsmonitoring BWIM (Bridge Weigh-In-Motion)",
+    "eng": "Germany – Bridge-inspection services – Belastungsmonitoring BWIM (Bridge Weigh-In-Motion)"
+   },
+   "buyer-country": [
+    "DEU"
+   ]
+  },
+  {
+   "deadline-receipt-request": [
+    "2026-11-02T12:00:00+01:00"
+   ],
+   "place-of-performance": [
+    "IE042",
+    "IRL",
+    "IE042",
+    "IRL"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "689814-2026",
+   "classification-cpv": [
+    "71311000",
+    "71300000",
+    "71322000",
+    "71312000",
+    "71311000",
+    "71300000",
+    "71322000",
+    "71312000"
+   ],
+   "buyer-name": {
+    "eng": [
+     "Health Service Executive (HSE)"
+    ]
+   },
+   "publication-date": "2026-10-07+02:00",
+   "notice-title": {
+    "gle": "Éire – Civil engineering consultancy services – Mini-Competition for Civil/Structural Engineering for the Decentralization of the Campus Central Heating System at University Hospital Galway",
+    "pol": "Irlandia – Usługi doradcze w zakresie inżynierii lądowej i wodnej – Mini-Competition for Civil/Structural Engineering for the Decentralization of the Campus Central Heating System at University Hospital Galway",
+    "deu": "Irland – Beratung im Tief- und Hochbau – Mini-Competition for Civil/Structural Engineering for the Decentralization of the Campus Central Heating System at University Hospital Galway",
+    "eng": "Ireland – Civil engineering consultancy services – Mini-Competition for Civil/Structural Engineering for the Decentralization of the Campus Central Heating System at University Hospital Galway"
+   },
+   "buyer-country": [
+    "IRL"
+   ]
+  },
+  {
+   "deadline-receipt-request": [
+    "2026-11-10T11:00:58Z",
+    "2026-11-10T11:00:58Z",
+    "2026-11-10T11:00:58Z",
+    "2026-11-10T11:00:58Z",
+    "2026-11-10T11:00:58Z"
+   ],
+   "place-of-performance": [
+    "NO081",
+    "NOR",
+    "NO081",
+    "NO081",
+    "NO081",
+    "NO081",
+    "NO081",
+    "NOR",
+    "NOR",
+    "NOR",
+    "NOR",
+    "NOR"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "700287-2026",
+   "classification-cpv": [
+    "72266000",
+    "72000000",
+    "72266000",
+    "72266000",
+    "72266000",
+    "72266000",
+    "72266000",
+    "72000000",
+    "72000000",
+    "72000000",
+    "72000000",
+    "72000000"
+   ],
+   "buyer-name": {
+    "eng": [
+     "AVINOR AS"
+    ]
+   },
+   "publication-date": "2026-10-09+02:00",
+   "notice-title": {
+    "gle": "An Iorua – Software consultancy services – Avinor AS - Framework agreement for IFS consultants",
+    "pol": "Norwegia – Usługi doradcze w zakresie oprogramowania – Avinor AS - Framework agreement for IFS consultants",
+    "deu": "Norwegen – Software-Beratung – Avinor AS - Framework agreement for IFS consultants",
+    "eng": "Norway – Software consultancy services – Avinor AS - Framework agreement for IFS consultants"
+   },
+   "buyer-country": [
+    "NOR"
+   ]
+  },
+  {
+   "deadline-receipt-request": [
+    "2026-11-12T09:00:00+01:00"
+   ],
+   "place-of-performance": [
+    "PL713",
+    "POL",
+    "PL713",
+    "POL"
+   ],
+   "deadline-receipt-tender-date-lot": [
+    "2026-11-12+01:00"
+   ],
+   "notice-type": "cn-standard",
+   "publication-number": "697014-2026",
+   "classification-cpv": [
+    "90500000",
+    "90512000",
+    "90513100",
+    "90514000",
+    "90533000",
+    "90500000",
+    "90512000",
+    "90513100",
+    "90514000",
+    "90533000"
+   ],
+   "buyer-name": {
+    "pol": [
+     "Gmina Radomsko"
+    ]
+   },
+   "publication-date": "2026-10-09+02:00",
+   "notice-title": {
+    "gle": "An Pholainn – Refuse and waste related services – Kompleksowy odbiór i zagospodarowanie odpadów komunalnych pochodzących z zamieszkałych nieruchomości na terenie Gminy Radomsko w 2027 r.",
+    "pol": "Polska – Usługi związane z odpadami – Kompleksowy odbiór i zagospodarowanie odpadów komunalnych pochodzących z zamieszkałych nieruchomości na terenie Gminy Radomsko w 2027 r.",
+    "deu": "Polen – Dienstleistungen im Zusammenhang mit Siedlungs- und anderen Abfällen – Kompleksowy odbiór i zagospodarowanie odpadów komunalnych pochodzących z zamieszkałych nieruchomości na terenie Gminy Radomsko w 2027 r.",
+    "eng": "Poland – Refuse and waste related services – Kompleksowy odbiór i zagospodarowanie odpadów komunalnych pochodzących z zamieszkałych nieruchomości na terenie Gminy Radomsko w 2027 r."
+   },
+   "buyer-country": [
+    "POL"
+   ]
+  }
+ ],
+ "totalNoticeCount": 4,
+ "iterationNextToken": null,
+ "timedOut": false
+}

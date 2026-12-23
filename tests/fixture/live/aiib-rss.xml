@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Example Bank Project Procurement Opportunities (synthetic test data)</title>
+			<description>Synthetic fixture: invented items in the shape of the AIIB project procurement RSS.</description>
+			<link>https://www.aiib.org/project-procurements</link>
+			<language>en</language>
+
+			<item>
+						<title>Example Transmission Grid Expansion Project</title>
+						<link>https://www.aiib.org/en/projects/details/2026/_download/El-Salvador/Example-Procurement-Plan-EX-2026-0001.xlsx</link>
+						<pubDate>Oct 8, 2026</pubDate>
+						<description></description>
+					</item>
+<item>
+						<title>Example Metro Expansion Project – Phase I</title>
+						<link>https://www.aiib.org/en/projects/details/2026/_download/Azerbaijan/EX-2026-0002_Specific-Procurement-Notice.pdf</link>
+						<pubDate>Oct 8, 2026</pubDate>
+						<description></description>
+					</item>
+<item>
+						<title>Example Climate Resilient Irrigation and Water Drought and Flood Mitigation Project Phase 1</title>
+						<link>https://www.aiib.org/en/projects/details/2026/_download/Cambodia/EX-2026-0003_Consulting-Services.pdf</link>
+						<pubDate>Oct 8, 2026</pubDate>
+						<description>Feasibility Study for project preparation and Detail Engineering Design Phase 1</description>
+					</item>
+				</channel>
+</rss>

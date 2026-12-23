@@ -1,0 +1,38 @@
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <atom:link href="https://www.tenders.gov.au#rss.xml" rel="self" type="application/rss+xml" />
+    <title>AusTender Current ATM List (synthetic test data)</title>
+    <language>en-AU</language>
+    <link>https://www.tenders.gov.au/Atm/List</link>
+    <lastBuildDate>Thu, 08 Oct 2026 16:35:12 GMT</lastBuildDate>
+    <description>Synthetic fixture: invented notices in the shape of the AusTender current ATM list</description>
+    <item>
+      <title>EX-2026-0001: Request for Tender for the Example Health Technology Advisory Panel</title>
+      <link>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000001</link>
+      <description>&lt;p&gt;The Example Department of Health is seeking to establish a panel arrangement for health technology assessment and advisory services. Services include technology evaluations, expert reviews, research support and technical writing.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000001</guid>
+      <pubDate>Thu, 13 Aug 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
+      <title>EX-2026-0002: Example Business Verification Software</title>
+      <link>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000002</link>
+      <description>&lt;p&gt;Approach to Market for a software capability to verify example overseas businesses and monitor their registration status.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000002</guid>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
+      <title>EX-2026-0003: Example Pacific Infrastructure Support Facility</title>
+      <link>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000003</link>
+      <description>&lt;p&gt;The Example Pacific Infrastructure Support Facility will provide specialist technical, procurement and project delivery expertise to support example infrastructure investments from concept and preparation through to implementation and monitoring. Services may include engineering, financial and economic analysis, procurement, project and contract management, safeguards, climate resilience and advisory support.&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000003</guid>
+      <pubDate>Mon, 21 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+<item>
+      <title>EX-2026-0004: Example Training Area Road Works, QLD</title>
+      <link>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000004</link>
+      <description>&lt;p&gt;Example Training Area road works&lt;/p&gt;</description>
+      <guid>https://www.tenders.gov.au/Atm/Show/00000000-0000-4000-8000-000000000004</guid>
+      <pubDate>Wed, 16 Sep 2026 00:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
