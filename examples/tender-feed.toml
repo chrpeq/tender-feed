@@ -1,0 +1,11 @@
+# Example configuration. Relative paths resolve against root; root resolves against this file's directory.
+root = "."
+profile = "feed-profile.json"
+output_dir = "digests"
+register = "register.md"
+# Directories the tool must never write into, relative to root (for example a folder of bid dossiers).
+protected_dirs = ["request"]
+timezone = "Australia/Brisbane"
+timeout = 90
+stats_header = false
+provenance_sidecars = false
