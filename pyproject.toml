@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tender-feed"
+version = "1.0.0"
+description = "Poll public procurement feeds, score each notice against a keyword, CPV and country profile, and write a dated digest with byte-exact raw evidence."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["tender", "procurement", "ocds", "rss", "ted", "public-sector", "digest"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: POSIX :: Linux",
+  "Environment :: Console",
+  "Topic :: Office/Business",
+]
+
+[project.urls]
+Repository = "https://github.com/chrpeq/tender-feed"
+Homepage = "https://rpeq.com.au/ai-system/tender-feed"
+
+[project.scripts]
+tender-feed = "tender_feed.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+tender_feed = ["country.json"]

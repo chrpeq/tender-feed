@@ -1,0 +1,75 @@
+tender-feed is released under the MIT License (see LICENSE). This file lists the third-party material
+shipped with it and the terms that apply to that material. Everything not listed here is under the MIT
+licence.
+
+Country name data
+-----------------
+
+src/tender_feed/country.json is derived from the iso-codes project, version 4.18.0
+(https://salsa.debian.org/iso-codes-team/iso-codes), © 2001–2008 Alastair McKinstry, © 2004–2016 Christian
+Perrier, © 2005–2025 Dr. Tobias Quathamer, licensed under the GNU Lesser General Public License v2.1 or
+later; see LICENSES/LGPL-2.1.txt. This file is not under the MIT licence. It holds the ISO 3166-1 country
+names and alpha-3 codes from iso_3166-1.json (name, official_name and common_name of each entry) reduced to
+a lowercase name-to-code lookup, plus aliases seen in feed responses; its "_source" key records this.
+Replacing it with your own name-to-code file does not change the program.
+
+Fixture responses
+-----------------
+
+The files under tests/fixture/live/ are of two kinds.
+
+Recorded: trimmed, redacted copies of public procurement notices, recorded on 2026-10-09 from portals
+whose published terms permit redistribution. They remain the publishers' data under the terms below. They
+are test data only and are not licensed under this repository's MIT licence unless the publisher's own
+licence so permits. Officer names, email addresses and phone or fax numbers were replaced with REDACTED;
+each file was cut to a few notices. The request URL for each file is in tests/fixture/SOURCES.md.
+
+Synthetic: files written for this repository in the shape of a portal's response, because the portal's
+terms do not permit redistribution of its material or the portal publishes no reuse terms. Every notice,
+identifier, agency, officer and address in a synthetic file is invented; the identifiers carry an EX prefix
+or are all-zero GUIDs. Synthetic files are the authors' own work and are under the MIT licence.
+
+Recorded fixtures and their terms:
+
+Contains buy.nsw opportunity notices © State of New South Wales, NSW Treasury, licensed under CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). For current information go to buy.nsw. Trimmed and
+redacted. (tests/fixture/live/buynsw-rss.xml)
+
+The World Bank: Procurement Notice: World Bank Group
+(https://datacatalog.worldbank.org/search/dataset/0037776/procurement-notice), licensed under CC BY 4.0
+with the World Bank Terms of Use for Datasets
+(https://www.worldbank.org/ext/en/legal/terms-conditions/datasets). Anyone redistributing these files must
+include this same acknowledgment requirement. Subset of notices; contact details redacted.
+(tests/fixture/live/worldbank-*.json)
+
+Contains Government Electronic Tenders Service (GETS) notice summaries, Crown copyright © Ministry of
+Business, Innovation and Employment (New Zealand), reproduced under GETS Terms and Conditions clause 3.5
+(https://www.gets.govt.nz/GetsTermsAndConditions.htm). Potential suppliers must register at
+https://www.gets.govt.nz/ to obtain the complete documentation. Purchaser contact details removed; trimmed.
+(tests/fixture/live/gets-rss.xml)
+
+Contains public sector information licensed under the Open Government Licence v3.0
+(https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/): Find a Tender and Contracts
+Finder notice data, © Crown copyright. Trimmed; contact details redacted. (tests/fixture/live/uk-fts-p1.json,
+tests/fixture/live/uk-cf.json)
+
+Contains procurement notice data from TED (Tenders Electronic Daily), © European Union, 1998–2026, reused
+under the Commission Decision 2011/833/EU reuse policy; editorial content CC BY 4.0, metadata CC0 1.0
+(https://ted.europa.eu/en/legal-notice). Trimmed; title languages reduced; links removed.
+(tests/fixture/live/ted-p1.json)
+
+Contains information licensed under the Open Government Licence – Canada
+(https://open.canada.ca/en/open-government-licence-canada): CanadaBuys tender notices, Public Services and
+Procurement Canada. Header and 3 rows; contact columns redacted. (tests/fixture/live/canadabuys.csv)
+
+Synthetic fixtures (no third-party material; MIT like the rest of the repository). The reason each portal's
+fixture is synthetic is given once, in tests/fixture/SOURCES.md, Table-2.
+
+AusTender — tests/fixture/live/austender-rss.xml, austender-detail-*.html and .html.url,
+  tests/fixture/austender-detail-closed.html
+VendorPanel — tests/fixture/live/vendorpanel-home.html, vendorpanel-p1.json
+Tenders Tasmania — tests/fixture/live/tas-open.html
+NT Quotations and Tenders Online — tests/fixture/live/nt-current-p1.html
+AIIB — tests/fixture/live/aiib-rss.xml
+Vanuatu Central Tender Board — tests/fixture/live/vanuatu-rss.xml
+Kiribati Government procurement — tests/fixture/live/kiribati-rss.xml
